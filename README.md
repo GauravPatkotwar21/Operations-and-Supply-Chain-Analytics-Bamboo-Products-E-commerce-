@@ -28,10 +28,10 @@ An end-to-end data analytics project analyzing **10,000 e-commerce orders** (Jan
 
 ## Dashboard Preview
 ### Page 1: Sales Overview
-![Sales Overview](images/dashboard_sales_overview.png)
+![Sales Overview](images/dashboardpage1.png)
 
 ### Page 2: Logistics & Inventory Health
-![Logistics & Inventory](images/dashboard_logistics_inventory.png)
+![Logistics & Inventory](images/dashboardpage2.png)
 
 ---
 
