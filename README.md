@@ -6,7 +6,7 @@ An end-to-end data analytics project analyzing **10,000 e-commerce orders** (Jan
 
 ## Tech Stack
 * **Python:** Data cleaning, duplicate verification, outlier filtering, EDA & KPI feature engineering (`data_cleaning.py`, `duplicate_remove.py`, `kpi.py`)
-* **SQL (MySQL):** Multi-table queries, CTEs, window functions & KPI analysis (`operations_supply_chain_analysis.sql`)
+* **SQL (MySQL):** Multi-table queries, KPI and Data analysis (`operations_supply_chain_analysis.sql`)
 * **Power BI:** 2-page interactive dark-theme executive dashboard & DAX measures
 * **AI Tools:** Query optimization, visual polish & executive storytelling
 
@@ -46,7 +46,7 @@ An end-to-end data analytics project analyzing **10,000 e-commerce orders** (Jan
 ## Repository Structure
 ```text
 Operations-Supply-Chain-Analytics/
-├── data/           # Cleaned dataset (CSV)
+├── data/           # Cleaned dataset
 ├── images/         # Power BI dashboard screenshots (PNG)
 ├── powerbi/        # Power BI (.pbix) 2-page dashboard file
 ├── presentation/   # Final 14-slide executive report (PPTX)
